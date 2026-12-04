@@ -8,5 +8,7 @@
 - Reconstructed from the archived build files and the v0.8.0 manifest. The title
   now displays the project URL and version below SAGA and above the Start prompt.
 - The release package includes an Xdelta patch, a build manifest and checksums.
+- Retro Trans Automatic can find v0.8.0 after a catalog refresh. Select the
+  original Japanese BIN under **Automatic**.
 
 [Release notes and downloads](https://github.com/retro-trans/Brave-Saga/releases/tag/v0.8.0)

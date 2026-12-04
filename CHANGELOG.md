@@ -1,5 +1,13 @@
 # Changelog
 
+## Retro Trans Automatic for v0.8.0 — 2026-12-04
+
+- Registered the Japanese PS1 disc `SLPS-01756` and added the existing English
+  patch to the Automatic catalog with a verified release manifest.
+- Preserved the published Xdelta asset and its source and target image hashes.
+- Verified a public catalog refresh, automatic patch download, and BIN/CUE output
+  from the original Japanese disc.
+
 ## Toolchain publication — 2026-12-04
 
 - Published the disc, archive, script, graphics, and debugging tools with a

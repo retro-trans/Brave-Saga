@@ -20,9 +20,13 @@ remain in Japanese in this release.
 
 ### Apply
 
-Use [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher) or xdelta3 with
-an uncompressed dump of your own Japanese disc. If you have a CHD, extract its
-raw BIN first.
+In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest),
+open **Automatic**, click **Refresh catalog**, and select your original Japanese
+BIN. Choose **Latest** to install v0.8.0. Keep the original CUE beside its BIN
+so the app can produce a matching CUE for the English image.
+
+For manual patching, use [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher)
+or xdelta3. If you have a CHD, extract the raw BIN first.
 
 | Your source image | Patch |
 | --- | --- |
@@ -32,10 +36,11 @@ raw BIN first.
 xdelta3 -d -s "Shin Sedai Robot Senki - Brave Saga (Japan).bin" Brave-Saga-EN-v0.8.0.xdelta "Brave Saga (English v0.8.0).bin"
 ```
 
-Copy the original CUE and update its `FILE` line to point to the patched BIN.
-Open that CUE to boot the game. Start from a fresh boot and load an in-game
-memory-card save. Emulator save states can retain the old executable and graphics.
-The release includes SHA-256 checksums for the source, output, and patch.
+When applying the patch manually, copy the original CUE and update its `FILE`
+line to point to the patched BIN. Open the English CUE, start from a fresh boot,
+and load an in-game memory-card save. Emulator save states can retain the old
+executable and graphics. The release includes SHA-256 checksums for the source,
+output, and patch.
 
 ## Translate it
 
