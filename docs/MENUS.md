@@ -354,3 +354,20 @@ memory-card format and file-reading code intact.
 Verified on a copy of an existing card in DuckStation. The save displayed `Up to Ep. 2:
 The Brave's Mission` alongside `07:29:51` and loaded into Episode 3.
 [Data Load screenshot](../work/ui/titles/v0104_saved_episode_b.png).
+
+## 11. VARS Base map (0.10.15)
+
+The location header and numbered floor use the native lab printer. The English
+strings occupy their existing slots at `0x8019E3F4` and `0x8019E424`. The base
+heading is centered over its window. The floor draw call at `0x801A2240` writes
+one Latin digit from the native floor index, so the label is drawn entirely in
+the shared proportional font.
+
+Map room names come from the even-numbered `LABOTXT.TXT` rows 0 through 26.
+The builder limits each name to 88 px inside the 100 px room window. The shorter
+`Command Room` label measures 77 px. The description retains its own text row.
+The EXE and archive sizes stay fixed, and the change uses the existing PS1
+text renderer and archive loader. Physical PlayStation verification remains open.
+
+DuckStation rendered the VARS Base heading, `Floor 3`, Command Room and its help
+text together. [Base map screenshot](../work/ui/menu/v01015-vars-base-0.png).

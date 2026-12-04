@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.10.15 — 2026-12-05 (public release)
+
+- Translated the VARS Base heading and the numbered floor label on the base map.
+- Fitted Command Room and four other room names to the existing window.
+- Verified the Floor 3 Command Room view in DuckStation and confirmed that the
+  retail Xdelta patch reproduces the complete test disc.
+- Packaged the full patch for Retro Trans Automatic and manual installation.
+
 ## Retro Trans Automatic for v0.8.0 — 2026-12-04
 
 - Registered the Japanese PS1 disc `SLPS-01756` and added the existing English

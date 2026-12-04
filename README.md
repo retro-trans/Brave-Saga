@@ -12,17 +12,16 @@ one. [GitHub Issues](https://github.com/retro-trans/Brave-Saga/issues) ·
 
 ## Play it
 
-Download **[v0.8.0](https://github.com/retro-trans/Brave-Saga/releases/tag/v0.8.0)**.
-It includes English story and side-scenario dialogue, tutorial and lab text,
-unit and weapon names, and several battle menus and results windows.
-Opening text, movie subtitles, episode and victory cards, and the encyclopedia
-remain in Japanese in this release.
+Download **[v0.10.15](https://github.com/retro-trans/Brave-Saga/releases/tag/v0.10.15)**.
+It includes English dialogue, the opening narration, movie subtitles, episode
+and victory cards, and the VARS Base interface. Press START during battle
+animations to skip to the results.
 
 ### Apply
 
 In [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest),
 open **Automatic**, click **Refresh catalog**, and select your original Japanese
-BIN. Choose **Latest** to install v0.8.0. Keep the original CUE beside its BIN
+BIN. Choose **Latest** to install v0.10.15. Keep the original CUE beside its BIN
 so the app can produce a matching CUE for the English image.
 
 For manual patching, use [DeltaPatcher](https://github.com/marco-calautti/DeltaPatcher)
@@ -30,10 +29,10 @@ or xdelta3. If you have a CHD, extract the raw BIN first.
 
 | Your source image | Patch |
 | --- | --- |
-| Original Japanese SLPS-01756 disc, raw 2352-byte sector BIN | `Brave-Saga-EN-v0.8.0.xdelta` |
+| Original Japanese SLPS-01756 disc, raw 2352-byte sector BIN | `Brave-Saga-EN-v0.10.15.xdelta` |
 
 ```sh
-xdelta3 -d -s "Shin Sedai Robot Senki - Brave Saga (Japan).bin" Brave-Saga-EN-v0.8.0.xdelta "Brave Saga (English v0.8.0).bin"
+xdelta3 -d -s "Shin Sedai Robot Senki - Brave Saga (Japan).bin" Brave-Saga-EN-v0.10.15.xdelta "Brave Saga (English v0.10.15).bin"
 ```
 
 When applying the patch manually, copy the original CUE and update its `FILE`

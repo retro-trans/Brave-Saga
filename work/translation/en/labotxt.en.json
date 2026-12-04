@@ -1,0 +1,4658 @@
+{
+ "file": "work/source/grp/LABO/LABOTXT.TXT",
+ "note": "CRLF-separated SJIS lines; translate per line",
+ "rows": [
+  {
+   "id": 0,
+   "raw_hex": null,
+   "en": "Main Computer"
+  },
+  {
+   "id": 1,
+   "raw_hex": null,
+   "en": "Saves your battle record."
+  },
+  {
+   "id": 2,
+   "raw_hex": null,
+   "en": "Command Room"
+  },
+  {
+   "id": 3,
+   "raw_hex": null,
+   "en": "Stop by when you need information."
+  },
+  {
+   "id": 4,
+   "raw_hex": null,
+   "en": "Data Room"
+  },
+  {
+   "id": 5,
+   "raw_hex": null,
+   "en": "Read short explanations here."
+  },
+  {
+   "id": 6,
+   "raw_hex": null,
+   "en": "Exkaiser's Room"
+  },
+  {
+   "id": 7,
+   "raw_hex": null,
+   "en": "Talk with the Kaisers."
+  },
+  {
+   "id": 8,
+   "raw_hex": null,
+   "en": "Might Gaine HQ"
+  },
+  {
+   "id": 9,
+   "raw_hex": null,
+   "en": "Visit Maito and his team."
+  },
+  {
+   "id": 10,
+   "raw_hex": null,
+   "en": "Maintenance"
+  },
+  {
+   "id": 11,
+   "raw_hex": null,
+   "en": "Set Baan & co.'s abilities."
+  },
+  {
+   "id": 12,
+   "raw_hex": null,
+   "en": "Amano Rescue"
+  },
+  {
+   "id": 13,
+   "raw_hex": null,
+   "en": "Talk with Katori, Kenta and others."
+  },
+  {
+   "id": 14,
+   "raw_hex": null,
+   "en": "Brave Police"
+  },
+  {
+   "id": 15,
+   "raw_hex": null,
+   "en": "The Decker Room's annex."
+  },
+  {
+   "id": 16,
+   "raw_hex": null,
+   "en": "Dagwon's Room"
+  },
+  {
+   "id": 17,
+   "raw_hex": null,
+   "en": "Talk with the Dagwon members."
+  },
+  {
+   "id": 18,
+   "raw_hex": null,
+   "en": "Weapon Mods"
+  },
+  {
+   "id": 19,
+   "raw_hex": null,
+   "en": "Power up weapons and attacks."
+  },
+  {
+   "id": 20,
+   "raw_hex": null,
+   "en": "Da-Garn's Room"
+  },
+  {
+   "id": 21,
+   "raw_hex": null,
+   "en": "Talk with Seiji and friends."
+  },
+  {
+   "id": 22,
+   "raw_hex": null,
+   "en": "Advenger"
+  },
+  {
+   "id": 23,
+   "raw_hex": null,
+   "en": "Takuya, Kazuki, Dai are here."
+  },
+  {
+   "id": 24,
+   "raw_hex": null,
+   "en": "Item Factory"
+  },
+  {
+   "id": 25,
+   "raw_hex": null,
+   "en": "Make items here."
+  },
+  {
+   "id": 26,
+   "raw_hex": null,
+   "en": "Sortie"
+  },
+  {
+   "id": 27,
+   "raw_hex": null,
+   "en": "Go on to the next story."
+  },
+  {
+   "id": 28,
+   "raw_hex": null,
+   "en": "You can't enter this room right now."
+  },
+  {
+   "id": 29,
+   "raw_hex": null,
+   "en": "Choose a room with the D-pad,\\then press Circle."
+  },
+  {
+   "id": 30,
+   "raw_hex": null,
+   "en": "Self Recover"
+  },
+  {
+   "id": 31,
+   "raw_hex": null,
+   "en": "Self Supply"
+  },
+  {
+   "id": 32,
+   "raw_hex": null,
+   "en": "Strike Up"
+  },
+  {
+   "id": 33,
+   "raw_hex": null,
+   "en": "Defense Up"
+  },
+  {
+   "id": 34,
+   "raw_hex": null,
+   "en": "Agility Up"
+  },
+  {
+   "id": 35,
+   "raw_hex": null,
+   "en": "Speed Up SS"
+  },
+  {
+   "id": 36,
+   "raw_hex": null,
+   "en": "Recover Capsule S"
+  },
+  {
+   "id": 37,
+   "raw_hex": null,
+   "en": "Supply Capsule S"
+  },
+  {
+   "id": 38,
+   "raw_hex": null,
+   "en": "Strike Charge S"
+  },
+  {
+   "id": 39,
+   "raw_hex": null,
+   "en": "Defense Charge S"
+  },
+  {
+   "id": 40,
+   "raw_hex": null,
+   "en": "Agility Charge S"
+  },
+  {
+   "id": 41,
+   "raw_hex": null,
+   "en": "Speed Up S"
+  },
+  {
+   "id": 42,
+   "raw_hex": null,
+   "en": "Recover Capsule M"
+  },
+  {
+   "id": 43,
+   "raw_hex": null,
+   "en": "Supply Capsule M"
+  },
+  {
+   "id": 44,
+   "raw_hex": null,
+   "en": "Strike Charge M"
+  },
+  {
+   "id": 45,
+   "raw_hex": null,
+   "en": "Defense Charge M"
+  },
+  {
+   "id": 46,
+   "raw_hex": null,
+   "en": "Agility Charge M"
+  },
+  {
+   "id": 47,
+   "raw_hex": null,
+   "en": "Speed Up M"
+  },
+  {
+   "id": 48,
+   "raw_hex": null,
+   "en": "Recover Capsule F"
+  },
+  {
+   "id": 49,
+   "raw_hex": null,
+   "en": "Supply Capsule F"
+  },
+  {
+   "id": 50,
+   "raw_hex": null,
+   "en": "Recover Capsule L"
+  },
+  {
+   "id": 51,
+   "raw_hex": null,
+   "en": "Party Recover S"
+  },
+  {
+   "id": 52,
+   "raw_hex": null,
+   "en": "Strike Charge L"
+  },
+  {
+   "id": 53,
+   "raw_hex": null,
+   "en": "Defense Charge L"
+  },
+  {
+   "id": 54,
+   "raw_hex": null,
+   "en": "Agility Charge L"
+  },
+  {
+   "id": 55,
+   "raw_hex": null,
+   "en": "Party Recover M"
+  },
+  {
+   "id": 56,
+   "raw_hex": null,
+   "en": "Recover Capsule X"
+  },
+  {
+   "id": 57,
+   "raw_hex": null,
+   "en": "Supply Capsule X"
+  },
+  {
+   "id": 58,
+   "raw_hex": null,
+   "en": "Recover Capsule XX"
+  },
+  {
+   "id": 59,
+   "raw_hex": null,
+   "en": "Party Recover L"
+  },
+  {
+   "id": 60,
+   "raw_hex": null,
+   "en": "All Recover"
+  },
+  {
+   "id": 61,
+   "raw_hex": null,
+   "en": "All Supply"
+  },
+  {
+   "id": 62,
+   "raw_hex": null,
+   "en": "Heals own HP"
+  },
+  {
+   "id": 63,
+   "raw_hex": null,
+   "en": "Refills own EP"
+  },
+  {
+   "id": 64,
+   "raw_hex": null,
+   "en": "Raises own Attack"
+  },
+  {
+   "id": 65,
+   "raw_hex": null,
+   "en": "Raises own Defense"
+  },
+  {
+   "id": 66,
+   "raw_hex": null,
+   "en": "Raises own Accuracy"
+  },
+  {
+   "id": 67,
+   "raw_hex": null,
+   "en": "Cuts own Action Time"
+  },
+  {
+   "id": 68,
+   "raw_hex": null,
+   "en": "Heals ally HP (S)"
+  },
+  {
+   "id": 69,
+   "raw_hex": null,
+   "en": "Refills ally EP (S)"
+  },
+  {
+   "id": 70,
+   "raw_hex": null,
+   "en": "Raises own Attack"
+  },
+  {
+   "id": 71,
+   "raw_hex": null,
+   "en": "Raises own Defense"
+  },
+  {
+   "id": 72,
+   "raw_hex": null,
+   "en": "Raises own Accuracy"
+  },
+  {
+   "id": 73,
+   "raw_hex": null,
+   "en": "Cuts own Action Time"
+  },
+  {
+   "id": 74,
+   "raw_hex": null,
+   "en": "Heals ally HP (M)"
+  },
+  {
+   "id": 75,
+   "raw_hex": null,
+   "en": "Refills ally EP (M)"
+  },
+  {
+   "id": 76,
+   "raw_hex": null,
+   "en": "Raises own Attack"
+  },
+  {
+   "id": 77,
+   "raw_hex": null,
+   "en": "Raises own Defense"
+  },
+  {
+   "id": 78,
+   "raw_hex": null,
+   "en": "Raises own Accuracy"
+  },
+  {
+   "id": 79,
+   "raw_hex": null,
+   "en": "Cuts own Action Time"
+  },
+  {
+   "id": 80,
+   "raw_hex": null,
+   "en": "Ranged HP heal (M)"
+  },
+  {
+   "id": 81,
+   "raw_hex": null,
+   "en": "Ranged EP refill (M)"
+  },
+  {
+   "id": 82,
+   "raw_hex": null,
+   "en": "Heals ally HP (L)"
+  },
+  {
+   "id": 83,
+   "raw_hex": null,
+   "en": "Heals party HP (S)"
+  },
+  {
+   "id": 84,
+   "raw_hex": null,
+   "en": "Raises own Attack"
+  },
+  {
+   "id": 85,
+   "raw_hex": null,
+   "en": "Raises own Defense"
+  },
+  {
+   "id": 86,
+   "raw_hex": null,
+   "en": "Raises own Accuracy"
+  },
+  {
+   "id": 87,
+   "raw_hex": null,
+   "en": "Heals party HP (M)"
+  },
+  {
+   "id": 88,
+   "raw_hex": null,
+   "en": "Ranged HP heal"
+  },
+  {
+   "id": 89,
+   "raw_hex": null,
+   "en": "Ranged EP refill"
+  },
+  {
+   "id": 90,
+   "raw_hex": null,
+   "en": "Heals ally HP (L)"
+  },
+  {
+   "id": 91,
+   "raw_hex": null,
+   "en": "Heals party HP (L)"
+  },
+  {
+   "id": 92,
+   "raw_hex": null,
+   "en": "Fully heals own HP"
+  },
+  {
+   "id": 93,
+   "raw_hex": null,
+   "en": "Fully refills own EP"
+  },
+  {
+   "id": 94,
+   "raw_hex": null,
+   "en": "Holy War Baan Gaan"
+  },
+  {
+   "id": 95,
+   "raw_hex": null,
+   "en": "A Brave Descends!"
+  },
+  {
+   "id": 96,
+   "raw_hex": null,
+   "en": "The Brave's Mission"
+  },
+  {
+   "id": 97,
+   "raw_hex": null,
+   "en": "Shunpei & Yuta"
+  },
+  {
+   "id": 98,
+   "raw_hex": null,
+   "en": "Forest, Revive!"
+  },
+  {
+   "id": 99,
+   "raw_hex": null,
+   "en": "The Brave Is a Kid"
+  },
+  {
+   "id": 100,
+   "raw_hex": null,
+   "en": "Ghost Ship Secret"
+  },
+  {
+   "id": 101,
+   "raw_hex": null,
+   "en": "Storm-Calling Brave"
+  },
+  {
+   "id": 102,
+   "raw_hex": null,
+   "en": "Dinosaur Graveyard"
+  },
+  {
+   "id": 103,
+   "raw_hex": null,
+   "en": "Dangerous Sleep"
+  },
+  {
+   "id": 104,
+   "raw_hex": null,
+   "en": "Harbor City Targeted"
+  },
+  {
+   "id": 105,
+   "raw_hex": null,
+   "en": "Big Bug Panic"
+  },
+  {
+   "id": 106,
+   "raw_hex": null,
+   "en": "Dagwon Assemble!"
+  },
+  {
+   "id": 107,
+   "raw_hex": null,
+   "en": "When Hope Goes Dark"
+  },
+  {
+   "id": 108,
+   "raw_hex": null,
+   "en": "The Enemy Within"
+  },
+  {
+   "id": 109,
+   "raw_hex": null,
+   "en": "A New Power"
+  },
+  {
+   "id": 110,
+   "raw_hex": null,
+   "en": "Ruins Under Threat"
+  },
+  {
+   "id": 111,
+   "raw_hex": null,
+   "en": "Earth's Song"
+  },
+  {
+   "id": 112,
+   "raw_hex": null,
+   "en": "Golden Brave Appears"
+  },
+  {
+   "id": 113,
+   "raw_hex": null,
+   "en": "The Hidden Legend"
+  },
+  {
+   "id": 114,
+   "raw_hex": null,
+   "en": "Intermission"
+  },
+  {
+   "id": 115,
+   "raw_hex": null,
+   "en": "Seeking Power Stones"
+  },
+  {
+   "id": 116,
+   "raw_hex": null,
+   "en": "Message from Space"
+  },
+  {
+   "id": 117,
+   "raw_hex": null,
+   "en": "World Conquest Plan"
+  },
+  {
+   "id": 118,
+   "raw_hex": null,
+   "en": "Escape from Despair"
+  },
+  {
+   "id": 119,
+   "raw_hex": null,
+   "en": "Doubt"
+  },
+  {
+   "id": 120,
+   "raw_hex": null,
+   "en": "What Truly Matters"
+  },
+  {
+   "id": 121,
+   "raw_hex": null,
+   "en": "Return"
+  },
+  {
+   "id": 122,
+   "raw_hex": null,
+   "en": "Man-Made Isle Clash!"
+  },
+  {
+   "id": 123,
+   "raw_hex": null,
+   "en": "Shadow of Despair"
+  },
+  {
+   "id": 124,
+   "raw_hex": null,
+   "en": "Nanako"
+  },
+  {
+   "id": 125,
+   "raw_hex": null,
+   "en": "The Courageous"
+  },
+  {
+   "id": 126,
+   "raw_hex": null,
+   "en": "Wings of Hope"
+  },
+  {
+   "id": 127,
+   "raw_hex": null,
+   "en": "Sacred Song"
+  },
+  {
+   "id": 128,
+   "raw_hex": null,
+   "en": "The Brainwash Virus"
+  },
+  {
+   "id": 129,
+   "raw_hex": null,
+   "en": "Courage and Hope"
+  },
+  {
+   "id": 130,
+   "raw_hex": null,
+   "en": "The Braves' Day Off"
+  },
+  {
+   "id": 131,
+   "raw_hex": null,
+   "en": "Stop the Jailbreak!"
+  },
+  {
+   "id": 132,
+   "raw_hex": null,
+   "en": "Machine City SOS!"
+  },
+  {
+   "id": 133,
+   "raw_hex": null,
+   "en": "Big Mother"
+  },
+  {
+   "id": 134,
+   "raw_hex": null,
+   "en": "Frozen City"
+  },
+  {
+   "id": 135,
+   "raw_hex": null,
+   "en": "Volcano Isle Crisis!"
+  },
+  {
+   "id": 136,
+   "raw_hex": null,
+   "en": "Rise! Devil's Tower"
+  },
+  {
+   "id": 137,
+   "raw_hex": null,
+   "en": "The Minus Storm"
+  },
+  {
+   "id": 138,
+   "raw_hex": null,
+   "en": "For Someone Dear"
+  },
+  {
+   "id": 139,
+   "raw_hex": null,
+   "en": "Rule-Breaking Brave!"
+  },
+  {
+   "id": 140,
+   "raw_hex": null,
+   "en": "Plan to Purify Earth"
+  },
+  {
+   "id": 141,
+   "raw_hex": null,
+   "en": "The Reunion"
+  },
+  {
+   "id": 142,
+   "raw_hex": null,
+   "en": "To the Moon"
+  },
+  {
+   "id": 143,
+   "raw_hex": null,
+   "en": "Each One's Showdown!"
+  },
+  {
+   "id": 144,
+   "raw_hex": null,
+   "en": "By Your Side"
+  },
+  {
+   "id": 145,
+   "raw_hex": null,
+   "en": "Upgrade this weapon?"
+  },
+  {
+   "id": 146,
+   "raw_hex": null,
+   "en": " Upgraded %s."
+  },
+  {
+   "id": 147,
+   "raw_hex": null,
+   "en": "Weapons max out at level 5."
+  },
+  {
+   "id": 148,
+   "raw_hex": null,
+   "en": " Weapon R&D for %s went up!"
+  },
+  {
+   "id": 149,
+   "raw_hex": null,
+   "en": "Not enough CP to upgrade this weapon."
+  },
+  {
+   "id": 150,
+   "raw_hex": null,
+   "en": "Leave Weapon Mod Room?"
+  },
+  {
+   "id": 151,
+   "raw_hex": null,
+   "en": "Do not insert or remove."
+  },
+  {
+   "id": 152,
+   "raw_hex": null,
+   "en": "Checking the Memory Card..."
+  },
+  {
+   "id": 153,
+   "raw_hex": null,
+   "en": "Quit now. Are you sure?"
+  },
+  {
+   "id": 154,
+   "raw_hex": null,
+   "en": "Load this data?"
+  },
+  {
+   "id": 155,
+   "raw_hex": null,
+   "en": "Loading..."
+  },
+  {
+   "id": 156,
+   "raw_hex": null,
+   "en": "Overwrite this data?"
+  },
+  {
+   "id": 157,
+   "raw_hex": null,
+   "en": "Create new save data?"
+  },
+  {
+   "id": 158,
+   "raw_hex": null,
+   "en": "Saving..."
+  },
+  {
+   "id": 159,
+   "raw_hex": null,
+   "en": "Select a save file."
+  },
+  {
+   "id": 160,
+   "raw_hex": null,
+   "en": "Not enough free blocks, so\\you can't save to this Memory Card."
+  },
+  {
+   "id": 161,
+   "raw_hex": null,
+   "en": "There is no data to load."
+  },
+  {
+   "id": 162,
+   "raw_hex": null,
+   "en": "No Memory Card inserted."
+  },
+  {
+   "id": 163,
+   "raw_hex": null,
+   "en": "Load failed."
+  },
+  {
+   "id": 164,
+   "raw_hex": null,
+   "en": "Save failed."
+  },
+  {
+   "id": 165,
+   "raw_hex": null,
+   "en": "This Memory Card\\is not formatted.\\Format it now?"
+  },
+  {
+   "id": 166,
+   "raw_hex": null,
+   "en": "Format the card?"
+  },
+  {
+   "id": 167,
+   "raw_hex": null,
+   "en": "Formatting..."
+  },
+  {
+   "id": 168,
+   "raw_hex": null,
+   "en": "Formatting failed."
+  },
+  {
+   "id": 169,
+   "raw_hex": null,
+   "en": "Data saved."
+  },
+  {
+   "id": 170,
+   "raw_hex": null,
+   "en": "The final LIBRARY data will be\\saved. Choose where to save it.\\Press X to exit."
+  },
+  {
+   "id": 171,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 172,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 173,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 174,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 175,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 176,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 177,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 178,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 179,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 180,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 181,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 182,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 183,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 184,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 185,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 186,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 187,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 188,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 189,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 190,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 191,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 192,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 193,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 194,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 195,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 196,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 197,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 198,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 199,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 200,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 201,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 202,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 203,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 204,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 205,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 206,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 207,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 208,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 209,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 210,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 211,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 212,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 213,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 214,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 215,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 216,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 217,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 218,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 219,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 220,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 221,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 222,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 223,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 224,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 225,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 226,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 227,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 228,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 229,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 230,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 231,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 232,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 233,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 234,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 235,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 236,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 237,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 238,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 239,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 240,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 241,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 242,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 243,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 244,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 245,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 246,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 247,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 248,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 249,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 250,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 251,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 252,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 253,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 254,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 255,
+   "raw_hex": null,
+   "en": "System & Terms"
+  },
+  {
+   "id": 256,
+   "raw_hex": null,
+   "en": "About Parameters"
+  },
+  {
+   "id": 257,
+   "raw_hex": null,
+   "en": "Commands"
+  },
+  {
+   "id": 258,
+   "raw_hex": null,
+   "en": "Attacks"
+  },
+  {
+   "id": 259,
+   "raw_hex": null,
+   "en": "Power-Ups"
+  },
+  {
+   "id": 260,
+   "raw_hex": null,
+   "en": "The VARS Base"
+  },
+  {
+   "id": 261,
+   "raw_hex": null,
+   "en": "Active Turn"
+  },
+  {
+   "id": 262,
+   "raw_hex": null,
+   "en": "Terrain/Movement"
+  },
+  {
+   "id": 263,
+   "raw_hex": null,
+   "en": "CP"
+  },
+  {
+   "id": 264,
+   "raw_hex": null,
+   "en": "LIBRARY"
+  },
+  {
+   "id": 265,
+   "raw_hex": null,
+   "en": "HP and EP"
+  },
+  {
+   "id": 266,
+   "raw_hex": null,
+   "en": "EXP and Level"
+  },
+  {
+   "id": 267,
+   "raw_hex": null,
+   "en": "Attack"
+  },
+  {
+   "id": 268,
+   "raw_hex": null,
+   "en": "Defense"
+  },
+  {
+   "id": 269,
+   "raw_hex": null,
+   "en": "Accuracy"
+  },
+  {
+   "id": 270,
+   "raw_hex": null,
+   "en": "Movement"
+  },
+  {
+   "id": 271,
+   "raw_hex": null,
+   "en": "Action Time"
+  },
+  {
+   "id": 272,
+   "raw_hex": null,
+   "en": "Move"
+  },
+  {
+   "id": 273,
+   "raw_hex": null,
+   "en": "Attack"
+  },
+  {
+   "id": 274,
+   "raw_hex": null,
+   "en": "React"
+  },
+  {
+   "id": 275,
+   "raw_hex": null,
+   "en": "Items"
+  },
+  {
+   "id": 276,
+   "raw_hex": null,
+   "en": "Wait"
+  },
+  {
+   "id": 277,
+   "raw_hex": null,
+   "en": "Heal"
+  },
+  {
+   "id": 278,
+   "raw_hex": null,
+   "en": "Overall Status"
+  },
+  {
+   "id": 279,
+   "raw_hex": null,
+   "en": "Critical"
+  },
+  {
+   "id": 280,
+   "raw_hex": null,
+   "en": "Attributes"
+  },
+  {
+   "id": 281,
+   "raw_hex": null,
+   "en": "Combination"
+  },
+  {
+   "id": 282,
+   "raw_hex": null,
+   "en": "Terrain Effects"
+  },
+  {
+   "id": 283,
+   "raw_hex": null,
+   "en": "Unit Facing"
+  },
+  {
+   "id": 284,
+   "raw_hex": null,
+   "en": "Holy Brave Level Up"
+  },
+  {
+   "id": 285,
+   "raw_hex": null,
+   "en": "Weapon Upgrades"
+  },
+  {
+   "id": 286,
+   "raw_hex": null,
+   "en": "Braves' Rooms"
+  },
+  {
+   "id": 287,
+   "raw_hex": null,
+   "en": "Main Computer"
+  },
+  {
+   "id": 288,
+   "raw_hex": null,
+   "en": "Command Room"
+  },
+  {
+   "id": 289,
+   "raw_hex": null,
+   "en": "Data Room"
+  },
+  {
+   "id": 290,
+   "raw_hex": null,
+   "en": "Maintenance Room"
+  },
+  {
+   "id": 291,
+   "raw_hex": null,
+   "en": "Weapon Mod Room"
+  },
+  {
+   "id": 292,
+   "raw_hex": null,
+   "en": "Item Factory"
+  },
+  {
+   "id": 293,
+   "raw_hex": null,
+   "en": "Sortie"
+  },
+  {
+   "id": 294,
+   "raw_hex": null,
+   "en": "Turn order in this game is based on each\\unit's \"Action Time\" value.\\On the tactics map, this value counts\\down for all units at once, and a unit\\can act when its value reaches 0.\\This game calls this system Active Turn.\\Once a unit has acted, its \"Action Time\"\\resets to its starting value and begins\\counting down again."
+  },
+  {
+   "id": 295,
+   "raw_hex": null,
+   "en": "There are many kinds of terrain.\\Walking units' movement changes with the\\terrain, but flying units can enter any\\terrain at a movement cost of 1.\\However, no unit can enter structures\\such as high-rise buildings."
+  },
+  {
+   "id": 296,
+   "raw_hex": null,
+   "en": "Short for Custom Points.\\Earned by defeating enemies.\\Spend CP to develop items and to power\\up special attacks."
+  },
+  {
+   "id": 297,
+   "raw_hex": null,
+   "en": "This command lets you check your game\\progress. In LIBRARY you can view the\\following:\\\"Digest\"\\Read the synopsis of each series.\\\"Character List\"\\Check the characters who have appeared.\\\"Unit List\"\\Check the units that have appeared."
+  },
+  {
+   "id": 298,
+   "raw_hex": null,
+   "en": "\"Scenario List\"\\Digests of the scenarios you have\\cleared so far.\\\"Sound Test\"\\Listen to the music used in the game.\\\"Movies\"\\Watch the movies that have appeared in\\the game."
+  },
+  {
+   "id": 299,
+   "raw_hex": null,
+   "en": "\"Gallery\"\\View design art of the original \"Brave\\Holy War Baan Gaan\" characters seen so\\far."
+  },
+  {
+   "id": 300,
+   "raw_hex": null,
+   "en": "On the Main Computer, choose \"DATA LOAD\",\\then press L/R on the data screen to\\switch to \"LIBRARY\".\\Loading a record in that mode starts the\\LIBRARY for that record."
+  },
+  {
+   "id": 301,
+   "raw_hex": null,
+   "en": "HP is a unit's durability. If it drops\\to 0, the unit retreats.\\A retreated unit can't be used for the\\rest of that map, so be careful.\\EP shows how much energy a unit has\\left.\\Each unit uses EP for special attacks.\\Without enough EP, special attacks can't\\be used, so be careful."
+  },
+  {
+   "id": 302,
+   "raw_hex": null,
+   "en": "Both HP and EP can be restored with items,\\and EP alone also recovers slowly on its\\own. Choosing Wait raises the recovery."
+  },
+  {
+   "id": 303,
+   "raw_hex": null,
+   "en": "Units gain EXP by attacking enemies.\\When EXP reaches a set amount, the unit\\levels up and its stats increase.\\"
+  },
+  {
+   "id": 304,
+   "raw_hex": null,
+   "en": "Shows the unit's attack power.\\This value plus the weapon's power\\determines the damage dealt to enemies.\\This value rises when the unit levels\\up."
+  },
+  {
+   "id": 305,
+   "raw_hex": null,
+   "en": "Shows the unit's defensive power.\\The higher this value, the more damage\\from enemies is reduced.\\This value rises when the unit levels\\up."
+  },
+  {
+   "id": 306,
+   "raw_hex": null,
+   "en": "Shows the unit's accuracy (how precise\\its attacks are).\\The higher this value, the easier it is\\to hit enemies.\\However, special attacks also have their\\own accuracy, so the final hit rate\\takes that value into account."
+  },
+  {
+   "id": 307,
+   "raw_hex": null,
+   "en": "Shows how far the unit can move.\\Movement is determined by each unit's\\traits."
+  },
+  {
+   "id": 308,
+   "raw_hex": null,
+   "en": "Shows the time until the unit can act.\\The lower the number, the sooner the\\unit can move."
+  },
+  {
+   "id": 309,
+   "raw_hex": null,
+   "en": "Choose to move the unit whose turn it\\is.\\The movable range is then shown in blue;\\move the cursor to pick the destination.\\You can't enter a hex that already holds\\another unit."
+  },
+  {
+   "id": 310,
+   "raw_hex": null,
+   "en": "Choose this to attack an enemy unit.\\The attack range is then shown in red;\\move the cursor to pick the target.\\You can't select allied units, spots\\with no enemy, or special attacks you\\lack the EP for.\\After attacking, the turn automatically\\passes to the next unit."
+  },
+  {
+   "id": 311,
+   "raw_hex": null,
+   "en": "Choose what your unit does when it is\\attacked. There are three main types:\\\"Special Attack\", \"Defend\" and \"Evade\"."
+  },
+  {
+   "id": 312,
+   "raw_hex": null,
+   "en": "\"Special Attack\" strikes back at the\\foe, but it is canceled if the foe is\\out of range or you lack the EP.\\\"Defend\" means just that: it guards\\against the attack and reduces damage.\\\"Evade\" is used to dodge the attack.\\Once chosen, this setting carries over\\for the rest of the game."
+  },
+  {
+   "id": 313,
+   "raw_hex": null,
+   "en": "Choose this to use an item.\\After using an item, only \"React\" and\\\"Wait\" can be chosen."
+  },
+  {
+   "id": 314,
+   "raw_hex": null,
+   "en": "Choose this to end the unit's action.\\Ending the action with Wait also raises\\EP recovery slightly."
+  },
+  {
+   "id": 315,
+   "raw_hex": null,
+   "en": "A special ability only some units have.\\Uses the unit's own EP to restore\\another unit's HP."
+  },
+  {
+   "id": 316,
+   "raw_hex": null,
+   "en": "Press the Triangle button on the tactics\\map to open it.\\It shows the parameters of every unit\\taking part in that tactics map."
+  },
+  {
+   "id": 317,
+   "raw_hex": null,
+   "en": "In battle, cheering and the like can\\temporarily boost an attack's effect and\\deal heavy damage.\\This is called a critical; the damage\\number is also shown in red.\\Some attacks even change their animation\\on a critical, so look for them."
+  },
+  {
+   "id": 318,
+   "raw_hex": null,
+   "en": "Some special attacks have an attribute.\\Each unit has attributes it is strong or\\weak against, so find them and fight\\effectively."
+  },
+  {
+   "id": 319,
+   "raw_hex": null,
+   "en": "Some attacks can be chosen only when a\\specific character is in an adjacent hex.\\These are Combination Attacks. They are\\very powerful but cost a lot of EP."
+  },
+  {
+   "id": 320,
+   "raw_hex": null,
+   "en": "When attacked, the damage taken and the\\evasion rate depend on the unit's\\terrain.\\When moving, try to move onto terrain\\that gives you the advantage."
+  },
+  {
+   "id": 321,
+   "raw_hex": null,
+   "en": "After moving or waiting, a yellow arrow\\appears.\\It shows the direction the unit is facing.\\This greatly affects the counterattack\\rate when attacked, so choose carefully."
+  },
+  {
+   "id": 322,
+   "raw_hex": null,
+   "en": "Power up Baan and the other Holy Braves\\in the Lab by assigning points. Raise\\them however you like."
+  },
+  {
+   "id": 323,
+   "raw_hex": null,
+   "en": "In the Lab you can level up each unit's\\special attacks. Power up your favorite\\units and let them shine!"
+  },
+  {
+   "id": 324,
+   "raw_hex": null,
+   "en": "Talk with the heroes of each series who\\have joined you."
+  },
+  {
+   "id": 325,
+   "raw_hex": null,
+   "en": "Record your battles so far here.\\You can also load records and view the\\LIBRARY in this room.\\After choosing \"DATA LOAD\", use L/R to\\choose between loading and viewing the\\LIBRARY."
+  },
+  {
+   "id": 326,
+   "raw_hex": null,
+   "en": "Operator Hiromi is standing by here.\\Stop by when you want information."
+  },
+  {
+   "id": 327,
+   "raw_hex": null,
+   "en": "Open the tutorial to get brief\\explanations."
+  },
+  {
+   "id": 328,
+   "raw_hex": null,
+   "en": "Allot Baan's ability points here.\\Be sure to drop by after each level up."
+  },
+  {
+   "id": 329,
+   "raw_hex": null,
+   "en": "Power up each unit's special attacks.\\If you have CP to spare, power them up!"
+  },
+  {
+   "id": 330,
+   "raw_hex": null,
+   "en": "Build items here.\\Developing many items levels up the Item\\Factory, letting you develop all kinds\\of items."
+  },
+  {
+   "id": 331,
+   "raw_hex": null,
+   "en": "Choose this to leave Lab mode and go on\\to the next stage.\\Make sure nothing is left undone first."
+  },
+  {
+   "id": 332,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 333,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 334,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 335,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 336,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 337,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 338,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 339,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 340,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 341,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 342,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 343,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 344,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 345,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 346,
+   "raw_hex": null,
+   "en": "AntiP"
+  },
+  {
+   "id": 347,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 348,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 349,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 350,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 351,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 352,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 353,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 354,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 355,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 356,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 357,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 358,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 359,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 360,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 361,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 362,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 363,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 364,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 365,
+   "raw_hex": null,
+   "en": "Heat Blade"
+  },
+  {
+   "id": 366,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 367,
+   "raw_hex": null,
+   "en": "Heat Blade"
+  },
+  {
+   "id": 368,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 369,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 370,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 371,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 372,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 373,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 374,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 375,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 376,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 377,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 378,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 379,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 380,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 381,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 382,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 383,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 384,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 385,
+   "raw_hex": null,
+   "en": "Elec Bash"
+  },
+  {
+   "id": 386,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 387,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 388,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 389,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 390,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 391,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 392,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 393,
+   "raw_hex": null,
+   "en": "Heat Beam"
+  },
+  {
+   "id": 394,
+   "raw_hex": null,
+   "en": "Heat Beam"
+  },
+  {
+   "id": 395,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 396,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 397,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 398,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 399,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 400,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 401,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 402,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 403,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 404,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 405,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 406,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 407,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 408,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 409,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 410,
+   "raw_hex": null,
+   "en": "Elec Blade"
+  },
+  {
+   "id": 411,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 412,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 413,
+   "raw_hex": null,
+   "en": "AntiP"
+  },
+  {
+   "id": 414,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 415,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 416,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 417,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 418,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 419,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 420,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 421,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 422,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 423,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 424,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 425,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 426,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 427,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 428,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 429,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 430,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 431,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 432,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 433,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 434,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 435,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 436,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 437,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 438,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 439,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 440,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 441,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 442,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 443,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 444,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 445,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 446,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 447,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 448,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 449,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 450,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 451,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 452,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 453,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 454,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 455,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 456,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 457,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 458,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 459,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 460,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 461,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 462,
+   "raw_hex": null,
+   "en": "Heat Blade"
+  },
+  {
+   "id": 463,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 464,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 465,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 466,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 467,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 468,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 469,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 470,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 471,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 472,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 473,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 474,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 475,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 476,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 477,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 478,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 479,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 480,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 481,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 482,
+   "raw_hex": null,
+   "en": "Elec Beam"
+  },
+  {
+   "id": 483,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 484,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 485,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 486,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 487,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 488,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 489,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 490,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 491,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 492,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 493,
+   "raw_hex": null,
+   "en": "Heat Beam"
+  },
+  {
+   "id": 494,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 495,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 496,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 497,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 498,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 499,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 500,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 501,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 502,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 503,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 504,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 505,
+   "raw_hex": null,
+   "en": "Heat Beam"
+  },
+  {
+   "id": 506,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 507,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 508,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 509,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 510,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 511,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 512,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 513,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 514,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 515,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 516,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 517,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 518,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 519,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 520,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 521,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 522,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 523,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 524,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 525,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 526,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 527,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 528,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 529,
+   "raw_hex": null,
+   "en": "Heat Beam"
+  },
+  {
+   "id": 530,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 531,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 532,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 533,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 534,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 535,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 536,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 537,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 538,
+   "raw_hex": null,
+   "en": "Cold Beam"
+  },
+  {
+   "id": 539,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 540,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 541,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 542,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 543,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 544,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 545,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 546,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 547,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 548,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 549,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 550,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 551,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 552,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 553,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 554,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 555,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 556,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 557,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 558,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 559,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 560,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 561,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 562,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 563,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 564,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 565,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 566,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 567,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 568,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 569,
+   "raw_hex": null,
+   "en": "Mind"
+  },
+  {
+   "id": 570,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 571,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 572,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 573,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 574,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 575,
+   "raw_hex": null,
+   "en": "Elec"
+  },
+  {
+   "id": 576,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 577,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 578,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 579,
+   "raw_hex": null,
+   "en": "Elec Blade"
+  },
+  {
+   "id": 580,
+   "raw_hex": null,
+   "en": "Beam Bash"
+  },
+  {
+   "id": 581,
+   "raw_hex": null,
+   "en": "Elec Blade"
+  },
+  {
+   "id": 582,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 583,
+   "raw_hex": null,
+   "en": "Elec Bash"
+  },
+  {
+   "id": 584,
+   "raw_hex": null,
+   "en": "Elec Heat"
+  },
+  {
+   "id": 585,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 586,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 587,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 588,
+   "raw_hex": null,
+   "en": "Heat Bash"
+  },
+  {
+   "id": 589,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 590,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 591,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 592,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 593,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 594,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 595,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 596,
+   "raw_hex": null,
+   "en": "Heat Beam"
+  },
+  {
+   "id": 597,
+   "raw_hex": null,
+   "en": "Heat Blade"
+  },
+  {
+   "id": 598,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 599,
+   "raw_hex": null,
+   "en": "Elec Heat"
+  },
+  {
+   "id": 600,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 601,
+   "raw_hex": null,
+   "en": "AntiP"
+  },
+  {
+   "id": 602,
+   "raw_hex": null,
+   "en": "Mind AntiP"
+  },
+  {
+   "id": 603,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 604,
+   "raw_hex": null,
+   "en": "AntiP"
+  },
+  {
+   "id": 605,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 606,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 607,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 608,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 609,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 610,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 611,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 612,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 613,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 614,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 615,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 616,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 617,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 618,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 619,
+   "raw_hex": null,
+   "en": "Heat"
+  },
+  {
+   "id": 620,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 621,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 622,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 623,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 624,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 625,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 626,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 627,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 628,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 629,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 630,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 631,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 632,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 633,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 634,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 635,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 636,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 637,
+   "raw_hex": null,
+   "en": "Beam"
+  },
+  {
+   "id": 638,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 639,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 640,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 641,
+   "raw_hex": null,
+   "en": "AntiP"
+  },
+  {
+   "id": 642,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 643,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 644,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 645,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 646,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 647,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 648,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 649,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 650,
+   "raw_hex": null,
+   "en": "None"
+  },
+  {
+   "id": 651,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 652,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 653,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 654,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 655,
+   "raw_hex": null,
+   "en": "Cold"
+  },
+  {
+   "id": 656,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 657,
+   "raw_hex": null,
+   "en": "Heat Blade"
+  },
+  {
+   "id": 658,
+   "raw_hex": null,
+   "en": "Bash"
+  },
+  {
+   "id": 659,
+   "raw_hex": null,
+   "en": "Blade"
+  },
+  {
+   "id": 660,
+   "raw_hex": null,
+   "en": "Res:Beam Weak:None"
+  },
+  {
+   "id": 661,
+   "raw_hex": null,
+   "en": "Res:Beam Weak:None"
+  },
+  {
+   "id": 662,
+   "raw_hex": null,
+   "en": "Res:Beam Weak:None"
+  },
+  {
+   "id": 663,
+   "raw_hex": null,
+   "en": "Res:Beam Weak:None"
+  },
+  {
+   "id": 664,
+   "raw_hex": null,
+   "en": "Res:Beam Weak:None"
+  },
+  {
+   "id": 665,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:Cold"
+  },
+  {
+   "id": 666,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:Cold"
+  },
+  {
+   "id": 667,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:Cold"
+  },
+  {
+   "id": 668,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 669,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:None"
+  },
+  {
+   "id": 670,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:None"
+  },
+  {
+   "id": 671,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 672,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 673,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 674,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 675,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 676,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 677,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 678,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 679,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 680,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 681,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 682,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:AntiP"
+  },
+  {
+   "id": 683,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 684,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 685,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 686,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 687,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 688,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 689,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 690,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 691,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 692,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 693,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 694,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 695,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 696,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 697,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 698,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 699,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 700,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 701,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 702,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 703,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 704,
+   "raw_hex": null,
+   "en": "Res:Cold Weak:Heat"
+  },
+  {
+   "id": 705,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 706,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:AntiP"
+  },
+  {
+   "id": 707,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:None"
+  },
+  {
+   "id": 708,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:None"
+  },
+  {
+   "id": 709,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:None"
+  },
+  {
+   "id": 710,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 711,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:AntiP"
+  },
+  {
+   "id": 712,
+   "raw_hex": null,
+   "en": "Res:Cold Weak:AntiP"
+  },
+  {
+   "id": 713,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:AntiP"
+  },
+  {
+   "id": 714,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 715,
+   "raw_hex": null,
+   "en": "Res:Mind Weak:AntiP"
+  },
+  {
+   "id": 716,
+   "raw_hex": null,
+   "en": "Res:Mind Weak:None"
+  },
+  {
+   "id": 717,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:None"
+  },
+  {
+   "id": 718,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:None"
+  },
+  {
+   "id": 719,
+   "raw_hex": null,
+   "en": "Res:Blade Weak:None"
+  },
+  {
+   "id": 720,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 721,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 722,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:None"
+  },
+  {
+   "id": 723,
+   "raw_hex": null,
+   "en": "Res:Mind Weak:None"
+  },
+  {
+   "id": 724,
+   "raw_hex": null,
+   "en": "Res:Mind Weak:None"
+  },
+  {
+   "id": 725,
+   "raw_hex": null,
+   "en": "Res:Mind Weak:None"
+  },
+  {
+   "id": 726,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 727,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 728,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 729,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 730,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 731,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 732,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 733,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 734,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 735,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:None"
+  },
+  {
+   "id": 736,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 737,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 738,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 739,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 740,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 741,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 742,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 743,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 744,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 745,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 746,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 747,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 748,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 749,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 750,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 751,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 752,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 753,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 754,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 755,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 756,
+   "raw_hex": null,
+   "en": ""
+  },
+  {
+   "id": 757,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 758,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 759,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 760,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 761,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 762,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 763,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 764,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 765,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 766,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 767,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 768,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 769,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 770,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 771,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:Bash"
+  },
+  {
+   "id": 772,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 773,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 774,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:None"
+  },
+  {
+   "id": 775,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 776,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 777,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 778,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 779,
+   "raw_hex": null,
+   "en": "Res:None Weak:Elec"
+  },
+  {
+   "id": 780,
+   "raw_hex": null,
+   "en": "Res:None Weak:Elec"
+  },
+  {
+   "id": 781,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 782,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:AntiP"
+  },
+  {
+   "id": 783,
+   "raw_hex": null,
+   "en": "Res:None Weak:Elec"
+  },
+  {
+   "id": 784,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:AntiP"
+  },
+  {
+   "id": 785,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 786,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 787,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 788,
+   "raw_hex": null,
+   "en": "Res:None Weak:Beam"
+  },
+  {
+   "id": 789,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 790,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 791,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:None"
+  },
+  {
+   "id": 792,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:Heat"
+  },
+  {
+   "id": 793,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 794,
+   "raw_hex": null,
+   "en": "Res:Blade Weak:None"
+  },
+  {
+   "id": 795,
+   "raw_hex": null,
+   "en": "Res:Heat Weak:Cold"
+  },
+  {
+   "id": 796,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:Heat"
+  },
+  {
+   "id": 797,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 798,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 799,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 800,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 801,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 802,
+   "raw_hex": null,
+   "en": "Res:Cold Weak:Bash"
+  },
+  {
+   "id": 803,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 804,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 805,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 806,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 807,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 808,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 809,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 810,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 811,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 812,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 813,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 814,
+   "raw_hex": null,
+   "en": "Res:AntiP Weak:Elec"
+  },
+  {
+   "id": 815,
+   "raw_hex": null,
+   "en": "Res:Mind Weak:None"
+  },
+  {
+   "id": 816,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 817,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 818,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 819,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 820,
+   "raw_hex": null,
+   "en": "Res:Blade Weak:Beam"
+  },
+  {
+   "id": 821,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 822,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 823,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 824,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 825,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 826,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 827,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 828,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 829,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 830,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 831,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 832,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 833,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 834,
+   "raw_hex": null,
+   "en": "Res:Cold Weak:Bash"
+  },
+  {
+   "id": 835,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 836,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 837,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 838,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 839,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 840,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 841,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 842,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 843,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 844,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:Heat"
+  },
+  {
+   "id": 845,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:None"
+  },
+  {
+   "id": 846,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 847,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 848,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:AntiP"
+  },
+  {
+   "id": 849,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 850,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:Bash"
+  },
+  {
+   "id": 851,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 852,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 853,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 854,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 855,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 856,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:AntiP"
+  },
+  {
+   "id": 857,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:None"
+  },
+  {
+   "id": 858,
+   "raw_hex": null,
+   "en": "Res:None Weak:Elec"
+  },
+  {
+   "id": 859,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 860,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 861,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 862,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 863,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 864,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 865,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 866,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 867,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 868,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 869,
+   "raw_hex": null,
+   "en": "Res:None Weak:Bash"
+  },
+  {
+   "id": 870,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 871,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 872,
+   "raw_hex": null,
+   "en": "Res:Elec Weak:Bash"
+  },
+  {
+   "id": 873,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:None"
+  },
+  {
+   "id": 874,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:Heat"
+  },
+  {
+   "id": 875,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 876,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 877,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 878,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:Heat"
+  },
+  {
+   "id": 879,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 880,
+   "raw_hex": null,
+   "en": "Res:Bash Weak:Heat"
+  },
+  {
+   "id": 881,
+   "raw_hex": null,
+   "en": "Res:None Weak:Blade"
+  },
+  {
+   "id": 882,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 883,
+   "raw_hex": null,
+   "en": "Res:None Weak:Elec"
+  },
+  {
+   "id": 884,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 885,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 886,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 887,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 888,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 889,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 890,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 891,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 892,
+   "raw_hex": null,
+   "en": "Res:None Weak:Mind"
+  },
+  {
+   "id": 893,
+   "raw_hex": null,
+   "en": "Res:Cold Weak:Bash"
+  },
+  {
+   "id": 894,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 895,
+   "raw_hex": null,
+   "en": "Res:None Weak:Elec"
+  },
+  {
+   "id": 896,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 897,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 898,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 899,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 900,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 901,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 902,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 903,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 904,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 905,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 906,
+   "raw_hex": null,
+   "en": "Res:???  Weak:???"
+  },
+  {
+   "id": 907,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 908,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 909,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 910,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 911,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 912,
+   "raw_hex": null,
+   "en": "Res:None Weak:None"
+  },
+  {
+   "id": 913,
+   "raw_hex": null,
+   "en": "Res:None Weak:AntiP"
+  },
+  {
+   "id": 914,
+   "raw_hex": null,
+   "en": "Res:None Weak:Heat"
+  },
+  {
+   "id": 915,
+   "raw_hex": null,
+   "en": "%%"
+  },
+  {
+   "id": 916,
+   "raw_hex": null,
+   "en": ""
+  }
+ ],
+ "terms": {
+  "メインコンピュータ": "Main Computer",
+  "司令室": "Command Room",
+  "データ室": "Data Room",
+  "メンテナンスルーム": "Maintenance Room",
+  "武器改造室": "Weapon Mod Room",
+  "アイテム工場": "Item Factory",
+  "発進口": "Sortie",
+  "ラボ": "Lab",
+  "天野レスキュー隊出張所": "Amano Rescue Team Post",
+  "セルフリカバー": "Self Recover",
+  "セルフサプライ": "Self Supply",
+  "リカバーカプセル": "Recover Capsule",
+  "サプライカプセル": "Supply Capsule",
+  "ストライクチャージ": "Strike Charge",
+  "ディフェンスチャージ": "Defense Charge",
+  "アジリティチャージ": "Agility Charge",
+  "スピードアップ": "Speed Up",
+  "パーティーリカバー": "Party Recover",
+  "オールリカバー": "All Recover",
+  "オールサプライ": "All Supply",
+  "攻撃": "Attack",
+  "防御": "Defense (stat) / Defend (response choice)",
+  "命中": "Accuracy",
+  "移動力": "Movement",
+  "行動時間": "Action Time",
+  "移動": "Move",
+  "応戦": "React",
+  "待機": "Wait",
+  "回復": "Heal",
+  "必殺技": "special attack",
+  "回避": "Evade",
+  "アクティブターン": "Active Turn",
+  "タクティクスマップ": "tactics map",
+  "ヘクス": "hex",
+  "カスタムポイント": "Custom Points (CP)",
+  "経験値": "EXP",
+  "全体ステータス": "Overall Status",
+  "クリティカル": "Critical",
+  "属性": "Attribute",
+  "コンビネーションアタック": "Combination Attack",
+  "地形効果": "Terrain Effects",
+  "ＬＩＢＲＡＲＹ": "LIBRARY",
+  "ダイジェスト": "Digest",
+  "キャラクターリスト": "Character List",
+  "ユニットリスト": "Unit List",
+  "シナリオリスト": "Scenario List",
+  "サウンドテスト": "Sound Test",
+  "ムービー": "Movies",
+  "ギャラリー": "Gallery",
+  "勇者聖戦バーンガーン": "Brave Holy War Baan Gaan",
+  "ビーム": "Beam",
+  "刃": "Blade",
+  "熱": "Heat",
+  "電撃": "Elec",
+  "打撃": "Bash",
+  "冷気": "Cold",
+  "対人": "AntiP",
+  "精神": "Mind",
+  "なし": "None",
+  "強：": "Res:",
+  "弱：": "Weak:",
+  "○ボタン": "Circle",
+  "×ボタン": "X",
+  "△ボタン": "Triangle button",
+  "￥": "\\ (line-break code, ASCII stand-in)"
+ }
+}

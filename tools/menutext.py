@@ -36,6 +36,8 @@ YEN = b'\x81\x8f'
 FORMATS = ('%s', '%d', '%D', '%p')
 TYPEWRITER_MAX_UNITS = 255   # 0x801C71BF (byte) counts units in typewriter mode
 RESWEAK = range(660, 915)    # copied with memcpy(22) at 0x801AF9E4: keep <= 20 bytes (+ NUL NUL)
+ROOM_NAMES = range(0, 28, 2)
+ROOM_NAME_WIDTH = 88         # room box is 100 px wide, with text starting at x=8
 
 # (first, last, kind, limit px) — limits from docs/MENUS.md; None = compare with the Japanese
 GROUPS = [
@@ -102,10 +104,13 @@ def patch_labotxt(data, rows=None):
     rows = rows or load_rows()
     lines = split_lines(data)
     orig = list(lines)
+    glyphs = vwf.load_font()
     for i in range(LINE_COUNT):
         r = rows.get(i)
         if i in KEEP or not r or not r.get('en'):
             continue
+        if i in ROOM_NAMES and vwf.text_width(r['en'], glyphs) > ROOM_NAME_WIDTH:
+            raise ValueError(f'Room name on row {i} exceeds {ROOM_NAME_WIDTH} px')
         b = encode(r['en'])
         if len(b) // 2 > TYPEWRITER_MAX_UNITS:
             raise ValueError('line %d: %d units > %d' % (i, len(b) // 2, TYPEWRITER_MAX_UNITS))

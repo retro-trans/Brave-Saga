@@ -11,14 +11,18 @@ touched here; see docs/MENUS.md section 6.
 """
 import json
 import os
+from pathlib import Path
+import struct
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import menutext   # noqa: E402
 import vwf        # noqa: E402
+from masm import assemble  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, 'work', 'translation', 'en', 'exe_strings.json')
+BASE_MAP = Path(ROOT) / 'work' / 'translation' / 'en' / 'base_map.en.json'
 EXE_BASE = 0x80010000
 # string address -> (caller of the lab printer that loads it, x, y) — from the disassembly
 LAB_ROWS = {
@@ -30,6 +34,66 @@ LAB_ROWS = {
 }
 YEN_KEY = chr(92)   # menutext.encode's line-break character
 LINE_MIN = 240   # a lab message line may use the box width even where the Japanese line was short
+
+
+def patch_base_map(exe):
+    """Translate the location and render the base's three floor numbers in Latin."""
+    labels = json.loads(BASE_MAP.read_text(encoding='utf-8'))
+    name = labels['base_name']
+    floor = labels['floor_label']
+    prefix, separator, suffix = floor.partition('%d')
+    if not separator or suffix:
+        raise ValueError('The floor label needs one trailing %d')
+
+    glyphs = vwf.load_font()
+    name_width = vwf.text_width(name, glyphs)
+    if name_width > 124 or max(vwf.text_width(prefix + n, glyphs) for n in '123') > 66:
+        raise ValueError('A base map label exceeds its window')
+
+    exe = bytearray(exe)
+    for addr, original, label in [
+        (0x8019E3F4, '8140814082758260827182728aee926e814081408140', name),
+        (0x8019E424, '91e625648a4b9177', prefix + '1'),
+    ]:
+        offset = addr - EXE_BASE + 0x800
+        original = bytes.fromhex(original) + b'\0\0'
+        encoded = menutext.encode(label) + b'\0\0'
+        if exe[offset:offset + len(original)] != original or len(encoded) > len(original):
+            raise ValueError(f'Unexpected base map text slot at 0x{addr:08X}')
+        exe[offset:offset + len(original)] = encoded.ljust(len(original), b'\0')
+
+    x = (232 - name_width // 2 + 2) & ~3
+    position = 0x801A2208 - EXE_BASE + 0x800
+    if struct.unpack_from('<I', exe, position)[0] != 0x240500AC:
+        raise ValueError('Unexpected VARS Base heading position')
+    struct.pack_into('<I', exe, position, 0x24050000 | x)
+
+    # Keep every glyph in the proportional Latin renderer. The old %d path
+    # draws full-width digits, which can produce a broken digit after Latin text.
+    address = 0x801A2240
+    offset = address - EXE_BASE + 0x800
+    original = bytes.fromhex('''
+        1c80023c 476e4290 00000000 01004324 1000a3af 1a80043c
+        24e48424 20000524 9e000624 21380000 9c0f070c 00000000
+    ''')
+    code, _ = assemble(f'''
+        lui     v0, 0x801c
+        lbu     v0, 0x6e47(v0)
+        lui     a0, 0x801a
+        addiu   a0, a0, -0x1bdc
+        addiu   v0, v0, 0x31
+        sb      v0, {len(prefix)}(a0)
+        addiu   a1, zero, 0x20
+        addiu   a2, zero, 0x9e
+        move    a3, zero
+        nop
+        jal     0x801c3e70
+        nop
+    ''', base=address)
+    if len(code) != len(original) or exe[offset:offset + len(original)] != original:
+        raise ValueError('Unexpected base map floor renderer')
+    exe[offset:offset + len(code)] = code
+    return bytes(exe)
 
 
 def rows():
@@ -62,7 +126,7 @@ def patch(exe):
         assert len(b) <= size, (en, len(b), size)
         exe[o:o + size + 2] = b + b'\0' * (size + 2 - len(b))
         n += 1
-    return bytes(exe), ['lab printer EXE strings: %d' % n]
+    return patch_base_map(exe), ['lab printer EXE strings: %d' % n, 'base map location and floor labels']
 
 
 if __name__ == '__main__':
