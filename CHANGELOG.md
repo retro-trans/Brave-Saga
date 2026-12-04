@@ -1,6 +1,12 @@
 # Changelog
 
-## 0.10.15 — 2026-12-05 (public release)
+## 0.8.1 — 2026-12-05 (public release)
+
+- Published the cumulative fixes from local build 0.10.15 as the successor to
+  public release 0.8.0. Updated the in-game title credit to v0.8.1.
+- Withdrew the former v0.10.15 release and its Automatic route.
+
+## 0.10.15 — 2026-12-05 (local build)
 
 - Translated the VARS Base heading and the numbered floor label on the base map.
 - Fitted Command Room and four other room names to the existing window.
