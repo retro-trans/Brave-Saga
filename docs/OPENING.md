@@ -1,0 +1,15 @@
+# Opening sequence
+
+The translated captions live in `work/translation/en/opening/captions.en.json`. The 55 visible lines cover the creation narration and eleven robot profiles. The original blank cue, all 84 calls, the positions of the lines, and the scene transitions are preserved. The English typewriter shows two letters per step so the longer lines finish within their original timing windows. Profile captions use the same proportionally spaced Fusion Pixel glyphs and transparent font texture.
+
+The moving starfield now samples texture rows 0–239. The original “FOR THE 21ST CENTURY…” strip occupies rows 240–249 of the same TIM and has its own centered draw call. Keeping the starfield's texture coordinates above that strip prevents partial copies from scrolling into the narration.
+
+`tools/opening.py` reuses the original narration table and the opening's typewriter routine for the new drawing code and relocated strings. The initialization code uploads the Latin atlas to the blank rows of the native opening font page. Captions use standard PS1 textured sprites and the game's GPU functions. The drawing code waits for GPU access to finish before releasing its packet buffer. The build preserves the executable size, ISO extents, and TIM dimensions. Physical PlayStation playback has yet to be verified.
+
+The wordmark sheet at `work/translation/en/opening/logos.png` was generated with the built-in image tool. The builder crops and quantizes each cell into the existing `DMFONT00.TIM` through `DMFONT10.TIM` slots, retaining the two display sizes, the native palette format, and transparent index zero.
+
+DuckStation captures of the timed narration and the Da-Garn X profile are in `work/ui/opening/`. The checks exercise the native opening scene routines against the rebuilt disc.
+
+## Image generation prompt
+
+Use case: logo-brand. Asset: a single spritesheet of eleven NEW English title wordmarks for the opening montage of a 1990s robot RPG fangame translation. Art direct new, readable, strongly designed letterforms; no imitation of any published logo or franchise art. Exactly 3 evenly sized columns by 4 evenly sized rows on transparency; generously inset, one centered, horizontal wide wordmark on each cell; keep rows, columns and lettering separate. Row 1: “EXKAISER” (red and brass); “FIGHBIRD” (sunrise orange); “DA-GARN X” (cool blue edged in gold). Row 2: “MIGHT GAINE” (cobalt, cream and gold); “J-DECKER” (silver and slate blue); “GOLDRAN” (gold and ruby). Row 3: “DAG FIRE” (amber and orange); “DOUGRAM” (steel blue and rust-red accents); “SCOPEDOG” (emerald and dark green). Row 4: “GALIENT” (wine red and bright silver); “BAANGAAN” (sapphire and gold); blank. Use firm, clean, bold metallic slab letterforms, shallow bevel, limited contrasting gradients, minimal graphic punctuation. Stable letter silhouettes to survive reduction to 180 pixels per wordmark. Each logo is text-only with the exact word, exact spaces and hyphens indicated. No ornaments, no frames, no watermark, no cell grid, no texture behind the logos, no overlap between cells, final cell completely transparent.

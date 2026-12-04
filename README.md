@@ -37,12 +37,24 @@ Open that CUE to boot the game. Start from a fresh boot and load an in-game
 memory-card save. Emulator save states can retain the old executable and graphics.
 The release includes SHA-256 checksums for the source, output, and patch.
 
+## Translate it
+
+Use a dump of your own Japanese disc to extract the event script, edit text, and
+build a local test image. [Translation workflow](TRANSLATING.md) · [Tool reference](TOOLS.md)
+
+The tools on `main` follow active development. For the published v0.8.0 build,
+use the Xdelta asset from its release.
+
 ## What is here
 
 | Path | Contents |
 | --- | --- |
 | [Releases](https://github.com/retro-trans/Brave-Saga/releases) | Xdelta downloads, installation notes, and validation details |
 | [Release history](docs/RELEASES.md) | Changes and coverage by public release |
+| [Changelog](CHANGELOG.md) | Development build and tool changes |
+| [`tools/`](tools/) | Disc and archive utilities, script tools, renderers, and DuckStation debugging |
+| [Event-script format](docs/evd_format.md) | Message layout, instructions, and pointer handling |
+| [Engine notes](docs/VWF.md) | Variable-width font and real-hardware assumptions |
 | [Font notice](docs/fusion-pixel-font-license.md) | Fusion Pixel Font credit and SIL Open Font License |
 
 ## Do not sell this
